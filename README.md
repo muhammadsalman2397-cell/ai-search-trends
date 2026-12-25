@@ -22,4 +22,4 @@ Source: Google Trends (all categories, web search). Files are in `data/`.
 
 Download dates: _add the original and repeat dates here_.
 
-Open `dashboard.html` in a browser. It lists the 85 countries with data in all three files it compares, so its second-place counts differ slightly from those above.
+Open `index.html` in a browser. It lists the 85 countries with data in all three files it compares, so its second-place counts differ slightly from those above.
